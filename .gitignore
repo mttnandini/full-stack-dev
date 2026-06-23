@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/explainmotion.db
+
+# Node
+node_modules/
+dist/
+frontend/dist/
+
+# Local environment values
+.env
+.env.*
+!.env.example
+
+# OS/editor files
+.DS_Store
