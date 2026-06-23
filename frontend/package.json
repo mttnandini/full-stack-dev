@@ -19,6 +19,7 @@
     "lucide-react": "latest"
   },
   "devDependencies": {
+    "@eslint/js": "latest",
     "autoprefixer": "latest",
     "eslint": "latest",
     "eslint-plugin-react-hooks": "latest",
